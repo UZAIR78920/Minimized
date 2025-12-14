@@ -1,0 +1,40 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Repository CRM</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Book Repository CRM</h1>
+        <p>Manage customers & book orders easily</p>
+    </header>
+    <main>
+        <section class="form-section">
+            <h2>Add Customer</h2>
+            <input type="text" id="cn" placeholder="Customer Name">
+            <input type="email" id="ce" placeholder="Customer Email">
+            <button onclick="addC()">Add Customer</button>
+        </section>
+        <section class="form-section">
+            <h2>Add Order</h2>
+            <select id="cs"></select>
+            <input type="text" id="bt" placeholder="Book Title">
+            <input type="number" id="bq" placeholder="Quantity" min="1">
+            <button onclick="addO()">Add Order</button>
+        </section>
+        <section class="list-section">
+            <h2>Customers</h2>
+            <ul id="cl"></ul>
+        </section>
+        <section class="list-section">
+            <h2>Orders</h2>
+            <ul id="ol"></ul>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
